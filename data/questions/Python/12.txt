@@ -1,0 +1,10 @@
+arr = [10,20,30]
+
+key = 40
+
+for i in arr:
+
+    if i == key:
+        print("Found")
+
+print("Not Found")

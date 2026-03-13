@@ -1,0 +1,8 @@
+text = "Python"
+
+rev = ""
+
+for i in range(len(text)):
+    rev = rev + text[i]
+
+print(rev)

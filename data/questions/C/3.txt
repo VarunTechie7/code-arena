@@ -1,0 +1,17 @@
+#include<stdio.h>
+
+int main()
+{
+    char str[]="education";
+    int i,count=0;
+
+    for(i=0;str[i]!='\0';i++)
+    {
+        if(str[i]=='a'||'e'||'i'||'o'||'u')
+            count++;
+    }
+
+    printf("%d",count);
+
+    return 0;
+}

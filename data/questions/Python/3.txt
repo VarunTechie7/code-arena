@@ -1,0 +1,9 @@
+text = input("Enter string:")
+
+count = 0
+
+for ch in text:
+    if ch == 'a' or 'e' or 'i' or 'o' or 'u':
+        count += 1
+
+print(count)

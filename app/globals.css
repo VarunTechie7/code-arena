@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-900: #1e3a8a;
+  
+  --color-surface-50: #f8fafc;
+  --color-surface-100: #f1f5f9;
+  --color-surface-800: #1e293b;
+  --color-surface-900: #0f172a;
+}
+
+:root {
+  --background: var(--color-surface-50);
+  --foreground: var(--color-surface-900);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-surface-900);
+    --foreground: var(--color-surface-50);
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom utilities for SaaS feel */
+@layer utilities {
+  .glass-card {
+    @apply bg-white/80 dark:bg-surface-800/80 backdrop-blur-md border border-gray-200 dark:border-gray-700 shadow-xl rounded-2xl;
+  }
+  
+  .btn-primary {
+    @apply w-full py-4 px-6 bg-brand-600 hover:bg-brand-500 text-white font-semibold rounded-xl transition-all duration-200 shadow-md hover:shadow-lg active:scale-[0.98] flex justify-center items-center;
+  }
+  
+  .input-field {
+    @apply w-full p-4 bg-white dark:bg-surface-900 border border-gray-300 dark:border-gray-600 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all;
+  }
+}
